@@ -1,7 +1,5 @@
 ## I'm Thalys, welcome to my github🪐
-- 📓 I'm a software engineering student.
-- 🌱 I’m currently learning python.
-- ⚡ Fun fact: I'm also a musician.
+- 📓 I'm a software engineering graduate.
 
 <div>
   <a href="https://github.com/Yl-lY"/>
